@@ -4,7 +4,7 @@
   "quoteCurrency": "SOL",
   "solMode": false,
   "autoSweepSolToUsdc": true,
-  "capitalSol": 1.4,
+  "capitalSol": 2,
 
   "deployAmountSol": 0.5,
   "minSolToOpen": 0.1,
@@ -17,7 +17,7 @@
   "gasReserveUsdc": 0,
   "minUsdcToOpen": 30,
   "rentBufferSol": 0.06,
-  "maxPositions": 2,
+  "maxPositions": 3,
 
   "stopLossPct": -10,
   "emergencyPriceDropPct": -50,
